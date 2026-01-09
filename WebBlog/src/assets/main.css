@@ -1,0 +1,13 @@
+@import './base.css';
+
+#app {
+  width: 100%;
+  margin: 0 auto;
+  font-weight: normal;
+}
+
+/* 重置链接样式，使用base.css中的默认样式 */
+a {
+  text-decoration: none;
+  color: inherit;
+}
